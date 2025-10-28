@@ -1,0 +1,28 @@
+.page-wrapper {
+    padding: 20px;
+    max-width: 750px;
+    margin: 0 auto;
+    transition: backdrop-filter 0.3s ease;
+  }
+  
+  .page-title {
+    font-size: 1.3rem;
+    margin-bottom: 16px;
+    text-align: center;
+  }
+  
+  .chart-container {
+    height: 320px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.75);
+    transition: transform 0.3s ease, backdrop-filter 0.3s ease;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  /* Hover effect */
+  .chart-container:hover {
+    backdrop-filter: blur(5px);
+    transform: scale(1.03);
+  }
+  

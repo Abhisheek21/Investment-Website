@@ -1,0 +1,65 @@
+/* HomePage.css */
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.navbar {
+  background-color: #0a1929; /* dark blue shade */
+}
+
+.navbar-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-title {
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.navbar-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-button {
+  text-transform: none;
+  font-weight: 500;
+  border-radius: 20px;
+}
+
+/* Optional hover effects */
+.nav-button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Main content layout */
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 64px); /* subtract navbar height */
+  background-color: #f4f6f8;
+}
+
+.home-box {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 400px;
+}
+.footer {
+  background-color: #444;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
